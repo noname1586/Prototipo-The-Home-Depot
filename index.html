@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home Depot | Prototipo Add to Cart</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="plp" id="plp" aria-label="Listado de productos, demostración">
+      <img
+        class="background"
+        src="assets/plp.png"
+        alt="Referencia visual del listado de productos de Home Depot México"
+      />
+      <button
+        class="add-main"
+        id="add-main"
+        type="button"
+        aria-label="Agregar refrigerador Samsung al carrito"
+      >
+        Agregar
+      </button>
+      <button class="cart-trigger" id="cart-trigger" type="button">
+        🛒 <span id="badge">0</span><br />Carrito
+      </button>
+    </main>
+    <dialog id="drawer" aria-labelledby="drawer-title">
+      <header class="drawer-header">
+        <span class="check" aria-hidden="true">✓</span>
+        <h1 id="drawer-title">¡Producto agregado!</h1>
+        <button id="close" class="close" aria-label="Cerrar" autofocus>
+          ×
+        </button>
+      </header>
+      <div class="body">
+        <section class="summary">
+          <img src="assets/fridge.png" alt="Refrigerador Samsung" />
+          <div>
+            <p>
+              Samsung Refrigerador 22 pies French Door 3 puertas Digital
+              Inverter
+            </p>
+            <small>SKU 160632</small>
+            <p class="quantity">
+              Cantidad agregada: <span id="quantity">1</span>
+            </p>
+            <strong>$18,499.00</strong> <del>$27,499.00</del>
+          </div>
+        </section>
+        <div class="delivery">
+          Exclusivo para envío a domicilio<br />Entrega estimada: <b>mañana</b>
+        </div>
+        <section class="recommendations">
+          <h2>Completa tu proyecto</h2>
+          <div id="recommendations"></div>
+        </section>
+      </div>
+      <footer>
+        <div class="subtotal" aria-live="polite">
+          <span id="count">Subtotal para 1 producto</span
+          ><strong id="total">$18,499.00</strong>
+        </div>
+        <button class="primary" id="view-cart">Ir al carrito</button
+        ><button class="secondary" id="continue">Seguir comprando</button>
+      </footer>
+    </dialog>
+    <dialog id="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Tu carrito (demostración)</h2>
+      <ul id="cart-items"></ul>
+      <p id="cart-total"></p>
+      <button class="secondary" id="back">Seguir comprando</button>
+    </dialog>
+  </body>
+</html>
